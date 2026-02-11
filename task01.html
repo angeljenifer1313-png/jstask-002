@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Document</title>
+
+</head>
+
+<body>
+<h2 id="title">Hello World</h2>
+<p id="para">This is a paragraph.</p>
+<button onclick="changeContent()">Change Content</button>
+
+<script>
+ function changeContent() {
+
+document.getElementById("title").innerText "Text Changed!";
+
+document.getElementById("title").style.color = "green";
+
+document.getElementById("para").innerHTML = "Paragraph content updated.";
+
+document.getElementById("para").style.color = "blue";
+
+document.getElementById("para").style.fontSize = "20px";
+
+}
+
+</script>
+
+</body>
+
+</html>
